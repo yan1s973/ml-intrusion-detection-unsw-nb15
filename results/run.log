@@ -1,0 +1,18 @@
+seed 0 Logistic Regression: F1=0.8689
+seed 0 Random Forest: F1=0.8931
+seed 0 Gradient Boosting: F1=0.8969
+seed 0 Isolation Forest: F1=0.4702
+seed 1 Logistic Regression: F1=0.8689
+seed 1 Random Forest: F1=0.8924
+seed 1 Gradient Boosting: F1=0.8960
+seed 1 Isolation Forest: F1=0.5894
+seed 2 Logistic Regression: F1=0.8689
+seed 2 Random Forest: F1=0.8931
+seed 2 Gradient Boosting: F1=0.8966
+seed 2 Isolation Forest: F1=0.5805
+                     precision  recall      f1     fpr  roc_auc
+model                                                          
+Gradient Boosting       0.8223  0.9854  0.8965  0.2609   0.9856
+Isolation Forest        0.8506  0.4043  0.5467  0.0854   0.8098
+Logistic Regression     0.7822  0.9773  0.8689  0.3334   0.9663
+Random Forest           0.8157  0.9862  0.8929  0.2730   0.9790
